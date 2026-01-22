@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="92b0e78e-2458-4225-bebb-a3dbd4335a78" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/src/main/java/es/fplumara/dam1/actividades/alumnos/Actividad.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/es/fplumara/dam1/actividades/alumnos/Actividad.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/es/fplumara/dam1/actividades/alumnos/Alumno.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/es/fplumara/dam1/actividades/alumnos/Alumno.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/es/fplumara/dam1/actividades/supermercado/Actividad.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/es/fplumara/dam1/actividades/supermercado/Actividad.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,9 +15,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="38RsOmWwuE6gazO7ewsknIlG9BF" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -30,6 +28,7 @@
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
